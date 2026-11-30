@@ -3,7 +3,7 @@
 # 👋 Hi, I'm Daniel António Kapemba
 Conhecido por Denny AK
 
-### Backend & Database Developer in evolution · Cybersecurity Exploring
+### Database Admin · Backend Developer & Cybersecurity Interniship
 
 <img src="Imagens_1204Denny/banner_daniel_kapemba.png" alt="Banner_Daniel_Kapemba">
 
@@ -19,7 +19,7 @@ Conhecido por Denny AK
 
 ## 👨‍💻 About Me
 
-I'm **Daniel António Kapemba**, a software developer from **Angola**, currently i'm intern in backend development and penetration testing.
+I'm **Daniel António Kapemba**, a software developer from **Angola**, currently i'm intern in backend development and etical hacking.
 
 I'm particularly interested in what happens behind the interface — how applications process requests, how data is structured and stored, how systems communicate, and how vulnerabilities can compromise them. I'm absolutelly commited to becoming a **Cloud Security Engineer**
 
@@ -31,6 +31,8 @@ Backend & DB
 Systems & Networks
    ↓
 Cybersecurity
+   ↓
+Cloud
 ```
 
 I learn primarily by **building real projects, experimenting in laboratories and solving practical problems**.
@@ -137,18 +139,17 @@ Um projecto cujo o objectivo é reduzir a dificuldade de estudantes procurarem u
 
 **Focus:**
 
-
 > Repositório Disponível Em Breve
 
 ---
 
-### 🤖 Denny-ChatBot
+### 💻 FindTech
 
-A chatbot developed during an internship that processes user questions, searches for matching answers stored in a `.JSON` file and, when necessary, retrieves information from the Web.
+A web plataform with with finality to find technologies events, hackathon's, workshops... You can see the location and anothers informations about.
 
 **Focus:**
 
-`JavaScript` `JSON` `Web` `Logic`
+`JavaScript` `Web` `Logic`
 
 > Repositório Disponível Em Breve
 
