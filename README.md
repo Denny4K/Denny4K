@@ -11,7 +11,7 @@ Conhecido por Denny AK
 
 <br>
 
-💻
+</💻>
 
 </div>
 
